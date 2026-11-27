@@ -1,20 +1,20 @@
 # Latest build
 
-Built 2026-11-15 from the OpenStreetMap planet file of 2026-11-09.
+Built 2026-11-27 from the OpenStreetMap planet file of 2026-11-23.
 
 | Layer | Places |
 |---|---|
-| comms | 690,699 |
-| fuel | 792,256 |
-| medical | 1,575,117 |
-| power | 1,627,844 |
-| shelter | 1,547,623 |
-| supply | 1,678,706 |
-| transport | 290,298 |
-| water | 1,439,179 |
-| **All** | **9,641,722** |
+| comms | 693,316 |
+| fuel | 794,523 |
+| medical | 1,578,890 |
+| power | 1,632,318 |
+| shelter | 1,552,701 |
+| supply | 1,683,788 |
+| transport | 290,703 |
+| water | 1,442,223 |
+| **All** | **9,668,462** |
 
-112 public domain Bible translations in `scripture_public_domain.zip`.
+114 public domain Bible translations in `scripture_public_domain.zip`.
 
 Use it with Genesis: `genesis fetch --id survival_layers_world --id world_overview`
 
@@ -23,15 +23,15 @@ Map data and survival layers: © OpenStreetMap contributors, Open Database Licen
 Checksums:
 
 ```
-ada4572abe471ed657f4de725d966358ad4c262b0b8aec597413f07138d7e006  survival.sqlite.gz
-660e60cb3d555d19b224a5e54dd4d17bb5de3f61ddfff4daa6fa6797b8743fdb  world_overview.pmtiles
-ddfcf3cb8cb404c41e43a78557198029ee470ffdceb565212582ea6478cf24e9  scripture_public_domain.zip
-a8ab2c4fc5c4a12f94d2080a60ae2ed89e7779246b98817040e7ec808b9c47b5  comms.csv.gz
-24d86990712261ddc2fb865aec63c1ad28a7d11d63f2b396cc10438ddc84ac5c  fuel.csv.gz
-27ccdcdb61f9932d78f83a71cbdfcc6274409f55a5d0d388d0e1512ff9c845ad  medical.csv.gz
-3f9b8ebee1c68a6508c70ef30f3ad51e3c4fbea6f1388869a75292e11e1902f0  power.csv.gz
-1e13bb72f930655069ecc5f1afd2a8e16c5a3d38c1973fbc991fc0ee420f85ee  shelter.csv.gz
-3d3d7dabc24202be03f7f2eae3ebf8b27737e061c03e8be3e312249073c62e9c  supply.csv.gz
-443f52addd5394af2bda2cc76117e725d3b5329f6aaf10128a8583d28a524136  transport.csv.gz
-71c15b85777293ab6add5e189b7b8f1d825fc639b8a1f6d7670b40672a0d615f  water.csv.gz
+9d40d5f00a6b05d7cd1f927f365568369de080acbbcb8cf00caae67e6760c611  survival.sqlite.gz
+911188cf5d72f13f3b6199cc9ba035c423904c4412216d98beadbe94736302e2  world_overview.pmtiles
+ea58217c2914635ce17592a9e5b788b3c29b8a56b4f2aa90bbbaffd75bec96bc  scripture_public_domain.zip
+17df94b6d232524db252047ca24e3e7580f7ded7ebe17d744d2198f94fa1ca1e  comms.csv.gz
+7230b560d158f1d27e894b987bc779efb0c5213833b390b22980c29327158c9c  fuel.csv.gz
+414a88b0f536f82d84f04ee90f759722d6bc04ea8cd5e71c9ca3a6c54e714e40  medical.csv.gz
+6acb6cc15e95e48d7e5ca81c415484f213b14817a854f9e21c1aa5a47b34e290  power.csv.gz
+2baed9cc15c36a4fec5f0723d8f32282ff321866149701a6dda2ad960d9ca716  shelter.csv.gz
+bdcef63d3d504ac8dd89b8508e88ebe660223f5f290abb62ed6f8f302fd532df  supply.csv.gz
+05db38ccbebfd93c26d2badb40d05cf0d983fc2522fddab4c97c1b52e6daaf7f  transport.csv.gz
+dedc0bc30ccb342ccc715000182bc32365a3998c1670c91aea311e090457ae45  water.csv.gz
 ```

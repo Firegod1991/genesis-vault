@@ -1,24 +1,24 @@
 {
- "finished": "2026-11-27 18:54 UTC",
- "run": "https://github.com/Firegod1991/genesis-vault/actions/runs/46043507203",
+ "finished": "2026-12-27 15:53 UTC",
+ "run": "https://github.com/Firegod1991/genesis-vault/actions/runs/52125200297",
  "rehearsal": false,
  "published": true,
  "release": {
-  "tag": "2026.11",
+  "tag": "2026.12",
   "whole": true,
   "assets": {
    "SHA256SUMS": 908,
-   "comms.csv.gz": 11640416,
-   "fuel.csv.gz": 20342151,
-   "medical.csv.gz": 52590410,
-   "power.csv.gz": 31762868,
-   "scripture_public_domain.zip": 611520766,
-   "shelter.csv.gz": 38115308,
-   "supply.csv.gz": 46938133,
-   "survival.sqlite.gz": 758685024,
-   "transport.csv.gz": 7846904,
-   "water.csv.gz": 25623933,
-   "world_overview.pmtiles": 45140271
+   "comms.csv.gz": 11696345,
+   "fuel.csv.gz": 20472140,
+   "medical.csv.gz": 53002268,
+   "power.csv.gz": 31973311,
+   "scripture_public_domain.zip": 619074518,
+   "shelter.csv.gz": 38216184,
+   "supply.csv.gz": 47167509,
+   "survival.sqlite.gz": 766187818,
+   "transport.csv.gz": 7871998,
+   "water.csv.gz": 26418494,
+   "world_overview.pmtiles": 45227088
   }
  },
  "jobs": {
@@ -30,9 +30,9 @@
   "release": "success"
  },
  "source": {
-  "file": "planet-261123.osm.pbf",
-  "bytes": 96072105092,
-  "planet_date": "2026-11-23",
+  "file": "planet-261221.osm.pbf",
+  "bytes": 96568245666,
+  "planet_date": "2026-12-21",
   "rehearsal": false
  },
  "notes": {
@@ -46,31 +46,31 @@
    },
    "facts": {
     "cpus": "4",
-    "memory_kb": "16366632",
+    "memory_kb": "16366600",
     "mode": "planet",
-    "source": "planet-261123.osm.pbf",
-    "source_bytes": "96072105092",
-    "disk_free_before": "124511387648",
-    "download_seconds": "338",
+    "source": "planet-261221.osm.pbf",
+    "source_bytes": "96568245666",
+    "disk_free_before": "124134924288",
+    "download_seconds": "516",
     "checksum": "md5 verified",
-    "checksum_seconds": "230",
-    "filter_seconds": "2858",
-    "filtered_bytes": "891302757",
-    "build_seconds": "803",
-    "places": "9668462",
-    "database_bytes": "1813966848",
-    "pack_seconds": "150",
-    "survival_sqlite_gz_bytes": "758685024"
+    "checksum_seconds": "232",
+    "filter_seconds": "2295",
+    "filtered_bytes": "897408770",
+    "build_seconds": "534",
+    "places": "9776325",
+    "database_bytes": "1834065920",
+    "pack_seconds": "128",
+    "survival_sqlite_gz_bytes": "766187818"
    },
    "log_tail": [
-    "-rw-r--r-- 1 runner runner  31762868 Nov 27 18:51 power.csv.gz",
-    "-rw-r--r-- 1 runner runner  38115308 Nov 27 18:51 shelter.csv.gz",
-    "-rw-r--r-- 1 runner runner       111 Nov 27 18:53 source.json",
-    "-rw-r--r-- 1 runner runner      1924 Nov 27 18:51 stats.json",
-    "-rw-r--r-- 1 runner runner  46938133 Nov 27 18:52 supply.csv.gz",
-    "-rw-r--r-- 1 runner runner 758685024 Nov 27 18:53 survival.sqlite.gz",
-    "-rw-r--r-- 1 runner runner   7846904 Nov 27 18:52 transport.csv.gz",
-    "-rw-r--r-- 1 runner runner  25623933 Nov 27 18:51 water.csv.gz"
+    "-rw-r--r-- 1 runner runner  31973311 Dec 27 15:49 power.csv.gz",
+    "-rw-r--r-- 1 runner runner  38216184 Dec 27 15:50 shelter.csv.gz",
+    "-rw-r--r-- 1 runner runner       111 Dec 27 15:51 source.json",
+    "-rw-r--r-- 1 runner runner      1924 Dec 27 15:49 stats.json",
+    "-rw-r--r-- 1 runner runner  47167509 Dec 27 15:50 supply.csv.gz",
+    "-rw-r--r-- 1 runner runner 766187818 Dec 27 15:51 survival.sqlite.gz",
+    "-rw-r--r-- 1 runner runner   7871998 Dec 27 15:50 transport.csv.gz",
+    "-rw-r--r-- 1 runner runner  26418494 Dec 27 15:49 water.csv.gz"
    ]
   },
   "map": {
@@ -80,18 +80,18 @@
     "upload": "success"
    },
    "facts": {
-    "map_seconds": "3",
-    "world_overview_bytes": "45140271"
+    "map_seconds": "24",
+    "world_overview_bytes": "45227088"
    },
    "log_tail": [
     "",
-    "fetching chunks 100% |████████████████████████████| (43/43 MB, 53 MB/s)",
-    "2026/11/27 17:39:17 extract.go:606: Completed in 1.401021977s with 4 download threads (2426.0860878825583 tiles/s).",
-    "2026/11/27 17:39:17 extract.go:611: Extract required 5 total requests.",
-    "2026/11/27 17:39:17 extract.go:612: Extract transferred 45 MB (overfetch 0.05) for an archive size of 45 MB",
-    "wrote /home/runner/work/_temp/scratch/maps/world_overview.pmtiles (45.1 MB)",
-    "map_seconds=3",
-    "world_overview_bytes=45140271"
+    "fetching chunks 100% |██████████████████████████| (43/43 MB, 2.0 MB/s)",
+    "2026/12/27 14:48:20 extract.go:606: Completed in 23.007116019s with 4 download threads (147.73689986875763 tiles/s).",
+    "2026/12/27 14:48:20 extract.go:611: Extract required 5 total requests.",
+    "2026/12/27 14:48:20 extract.go:612: Extract transferred 45 MB (overfetch 0.05) for an archive size of 45 MB",
+    "wrote /home/runner/work/_temp/scratch/maps/world_overview.pmtiles (45.2 MB)",
+    "map_seconds=24",
+    "world_overview_bytes=45227088"
    ]
   },
   "scripture": {
@@ -101,20 +101,20 @@
     "upload": "success"
    },
    "facts": {
-    "scripture_listed": "114",
-    "scripture_seconds": "59",
-    "scripture_translations": "114",
-    "scripture_zip_bytes": "611520766"
+    "scripture_listed": "115",
+    "scripture_seconds": "145",
+    "scripture_translations": "115",
+    "scripture_zip_bytes": "619074518"
    },
    "log_tail": [
-    "  ok ukr1871_usfm.zip (zip integrity)",
-    "  ok ukrfb_html.zip (zip integrity)",
-    "  get ukrfb_usfm.zip (?)",
-    "  ok ukrfb_usfm.zip (zip integrity)",
-    "fetched 114, failed 0",
-    "scripture_seconds=59",
-    "scripture_translations=114",
-    "scripture_zip_bytes=611520766"
+    "  ok cmnswcb_html.zip (zip integrity)",
+    "  get cmnswcb_usfm.zip (?)",
+    "  ok cmnswcb_usfm.zip (zip integrity)",
+    "  ok hltmcsb_usfm.zip (zip integrity)",
+    "fetched 115, failed 0",
+    "scripture_seconds=145",
+    "scripture_translations=115",
+    "scripture_zip_bytes=619074518"
    ]
   }
  }
